@@ -1,0 +1,7 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Voxel Dominion V2</title><link rel="stylesheet" href="style.css"></head><body>
+<div id="menu" class="panel big"><h1>Voxel Dominion V2</h1><p>Optimized voxel sandbox with parkour, PvP kits, BR crafting and inventory.</p><label>Mode <select id="modeSel"><option value="parkour">Singleplayer Parkour</option><option value="pvp">Multiplayer PvP Kits</option><option value="br">Multiplayer Battle Royale</option></select></label><label>Kit <select id="kitSel"></select></label><button id="playBtn">Play</button><p class="small">Click the game to lock mouse. WASD move, Space jump, Shift sprint, 1-9 hotbar, Left click use/break, Right click place block, C craft, R respawn.</p></div>
+<div id="game"></div><div id="crosshair">+</div>
+<div id="hud"><div class="row"><b id="modeText">Mode</b><span id="playersText">Players: 1</span><span id="timerText"></span></div><div class="bar"><div id="hpBar"></div></div><div id="hpText">HP</div><div id="kitText"></div><div id="matText"></div><div id="hotbar"></div><div id="notice"></div></div>
+<div id="craft" class="panel hidden"><h2>Crafting</h2><div id="craftList"></div><p class="small">Battle Royale: collect for 10 peaceful minutes, craft, then fight to the death.</p></div>
+<div id="death" class="panel hidden"><h2>You died</h2><button id="respawnBtn">Respawn</button></div>
+<script type="module" src="client.js"></script></body></html>
